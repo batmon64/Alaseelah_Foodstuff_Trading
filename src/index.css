@@ -9,8 +9,10 @@
   }
 
   body {
-    @apply bg-[#F1E0CB] text-slate-900 antialiased;
+    @apply text-slate-900 antialiased;
+    background: #F1E0CB;
   }
+
 
   * {
     box-sizing: border-box;
@@ -41,6 +43,10 @@
 
   .section-padding {
     @apply py-20 px-4 md:px-8 lg:px-16;
+  }
+
+  .bg-sand-glow {
+    background: radial-gradient(ellipse at 55% 35%, #FAE9D0 0%, #F1E0CB 55%, #E8D0B5 100%);
   }
 }
 
